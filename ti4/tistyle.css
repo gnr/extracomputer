@@ -272,6 +272,10 @@ body {
     color: orange;
 }
 
+.clTEFaction {
+    color: crimson;
+}
+
 .highlight {
     border: 4px solid orange;
 }
